@@ -1,0 +1,39 @@
+.square {
+    width: 74px;
+    height: 74px;
+    border-radius: 4px;
+    border: 1px solid #ffffff;
+    background: radial-gradient(circle at top, #010324, #02000e);
+    color: #f3f3f3;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    outline: none;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 120ms ease, background 140ms ease, color 140ms ease;
+}
+@media (max-width: 480px) {
+    .square {
+        width: 60px;
+        height: 60px;
+    }
+}
+@media (max-width: 380px) {
+    .square {
+        width: 74px;
+        height: 74px;
+    }
+}
+.square-winning {
+    background-color: #44ff2b !important;
+    background-image: none;
+    color: #000225;
+    font-weight: 700;
+}
+.square:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+    border: 1px solid #1be700;
+    background: #000000;
+}
